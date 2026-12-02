@@ -1,0 +1,14 @@
+:root{--bg:#101013;--ink:#e9e7e1;--mut:#9d9a93;--line:#2b2b30}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Serif TC",serif;display:grid;grid-template-columns:240px 1fr}aside{border-right:1px solid var(--line);min-height:100vh;position:sticky;top:0;padding:26px}aside a{display:block;padding:12px 8px;color:var(--ink);text-decoration:none;border-bottom:1px solid var(--line)}main{min-width:0}.topbar{display:none}.wrap{padding:34px}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}img{max-width:100%;display:block}@media(max-width:900px){body{grid-template-columns:1fr}aside{display:none}.topbar{display:flex;justify-content:space-between;padding:14px;background:#101013;border-bottom:1px solid var(--line);position:sticky;top:0}}#toTop{position:fixed;right:18px;bottom:18px;display:none}
+
+/* __FALLBACK_LAYOUT__ 自動補丁：確保共用版式在任何樣板都有基本樣式 */
+.hero,.stage,.cover,.full,.spread,.split,.trust{max-width:1240px;margin:0 auto;padding:36px 24px}
+.hero img,.stage img,.cover img,.full img{width:100%;border-radius:14px;object-fit:cover}
+.ed,.grid3,.split,.trust,.bento,.matrix,.shop,.doc,.plans,.hub,.cards,.prog,.lineup{display:grid;gap:14px;margin-top:16px}
+.ed,.split,.trust{grid-template-columns:1fr 1fr}
+.grid3,.shop,.doc,.plans,.hub,.cards,.prog,.lineup{grid-template-columns:repeat(3,1fr)}
+.sec{max-width:1240px;margin:0 auto;padding:36px 24px}
+.masonry,.cols{columns:2;column-gap:14px;max-width:1240px;margin:0 auto;padding:24px}
+.drawer{position:fixed;inset:0;z-index:120;display:none}.drawer.open{display:block}.drawer-bg{position:absolute;inset:0;background:rgba(0,0,0,.55)}.drawer-panel{position:absolute;top:0;right:0;bottom:0;width:min(340px,86vw);padding:22px;overflow:auto}
+@media(max-width:900px){.ed,.split,.trust,.grid3,.shop,.doc,.plans,.hub,.cards,.prog,.lineup{grid-template-columns:1fr!important}.masonry,.cols{columns:1}}
+
+@media(max-width:800px){main div[style*="grid-template-columns:1fr 1fr"]{grid-template-columns:1fr !important}}

@@ -1,0 +1,11 @@
+{
+  "id": "template-009",
+  "slug": "night-spa",
+  "name": "夜霧療癒 Night Spa",
+  "industryCategory": "美容健康",
+  "backgroundMode": "dark",
+  "layoutType": "Fullscreen Visual 沉浸視覺型",
+  "previewImage": "assets/img/preview.jpg",
+  "hasZip": false,
+  "pageCount": 12
+}

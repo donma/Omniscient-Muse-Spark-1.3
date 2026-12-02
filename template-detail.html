@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>樣板詳情｜全職設計視角</title><meta property="og:title" content="全職設計視角樣板"><meta property="og:description" content="作品級樣板庫"><meta property="og:image" content="https://picsum.photos/seed/cover/1200/630"><link rel="canonical" href="https://example.com/placeholder">
+<meta name="description" content="樣板詳情頁：大圖預覽、產業分類、版型說明、12 頁清單與 SEO 結構。">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@600;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/gallery.css">
+<style>
+.detail-hero{display:grid;grid-template-columns:1.1fr .9fr;gap:24px;background:#fff;border:1px solid var(--line);border-radius:24px;overflow:hidden}
+.detail-media{background:#131211;min-height:340px;position:relative}
+.detail-media img{width:100%;height:100%;object-fit:cover;display:block;min-height:340px}
+.detail-body{padding:28px}
+.detail-body h1{font-family:"Noto Serif TC",serif;margin:8px 0 10px;font-size:32px}
+.kv{display:grid;grid-template-columns:110px 1fr;gap:8px 12px;font-size:14px;margin:18px 0}
+.kv dt{color:#8a837b}.kv dd{margin:0;color:#131211}
+.pages{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.pages a{font-size:12px;padding:7px 11px;border-radius:999px;background:var(--paper);border:1px solid var(--line);text-decoration:none}
+@media(max-width:900px){.detail-hero{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="topbar"><div class="topbar-inner">
+<a class="brand" href="index.html"><span class="brand-mark">職</span><span><b>全職設計視角</b><small>FULLTIME VISION</small></span></a>
+<nav class="nav-desktop"><a href="index.html">首頁</a><a href="index.html#gallery">瀏覽樣板</a><a href="index.html#gallery">產業分類</a><a href="index.html#gallery">功能分類</a><a href="index.html#gallery">配色分類</a><a href="index.html#about">使用說明</a><a href="index.html#about">關於我們</a></nav>
+<div class="top-actions"><button class="hamburger" id="ham">☰</button></div>
+</div></header>
+<div class="drawer" id="drawer"><div class="drawer-bg"></div><div class="drawer-panel"><div style="display:flex;justify-content:space-between;align-items:center"><b>選單</b><button class="drawer-close">✕</button></div><a href="index.html">首頁</a><a href="index.html#gallery">瀏覽樣板</a><a href="index.html#about">使用說明</a></div></div>
+
+<main class="detail-wrap">
+<div class="crumb"><a href="index.html">首頁</a> / <a href="index.html#gallery">瀏覽樣板</a> / <span id="crumbName">樣板詳情</span></div>
+<div class="detail-hero">
+<div class="detail-media"><img id="dImg" src="" alt="樣板預覽"><div id="dFallback" style="display:none;position:absolute;inset:0;display:grid;place-items:center;color:#e8c77a;text-align:center;padding:24px"><div><b id="dFbName" style="font-family:serif;font-size:24px"></b><br><span style="font-size:12px;letter-spacing:.2em" id="dFbSub"></span></div></div></div>
+<div class="detail-body">
+<div class="card-kicker" id="dKicker"></div>
+<h1 id="dName"></h1>
+<p id="dDesc" style="color:#5d5751;line-height:1.8"></p>
+<dl class="kv" id="dKv"></dl>
+<div style="display:flex;gap:10px;flex-wrap:wrap;margin:14px 0">
+<a class="btn btn-dark" id="dDemo" href="#">預覽網站 →</a>
+<a class="btn" id="dPrompt" href="#" style="border:1px solid #131211">查看 Prompt</a>
+<span class="btn" style="background:#f3ece0;color:#8a837b;cursor:not-allowed">ZIP 待打包</span>
+</div>
+<h3 style="font-size:14px;letter-spacing:.2em">12 頁頁面清單</h3>
+<div class="pages" id="dPages"></div>
+<h3 style="font-size:14px;letter-spacing:.2em">功能 TAGS</h3>
+<div class="meta" id="dTags" style="display:flex;gap:6px;flex-wrap:wrap"></div>
+<p style="font-size:12px;color:#8a837b;line-height:1.8;margin-top:16px">圖片來源注意事項：樣板圖片僅作為設計示意，正式交付前請替換為客戶自有或已授權圖片。SEO 包含 title / description / OG / LocalBusiness 或 Organization Schema placeholder。</p>
+</div>
+</div>
+</main>
+<footer><div class="foot-bottom">© 全職設計視角 · template-detail 透過 query string 讀取資料</div></footer>
+<script src="assets/js/data.js"></script>
+<script>
+function getTemplateTags(t){ if(Array.isArray(t.tags)) return t.tags; if(t.tags&&typeof t.tags==='object') return Object.values(t.tags).flat().filter(Boolean); return []; }
+(function(){
+  const params=new URLSearchParams(location.search);
+  const id=params.get('id')||'template-001';
+  const all=(typeof TEMPLATES_DATA!=='undefined'&&TEMPLATES_DATA.length)?TEMPLATES_DATA:[];
+  const t=all.find(x=>x.id===id)||all[0];
+  if(!t){ document.body.innerHTML='<p style="padding:40px">找不到樣板</p>'; return; }
+  document.title=t.name+'｜全職設計視角';
+  document.getElementById('crumbName').textContent=t.name;
+  document.getElementById('dKicker').textContent=t.industryCategory+' · '+t.colorTheme+' · '+(t.backgroundMode==='dark'?'深色底':'淺色底');
+  document.getElementById('dName').textContent=t.name;
+  document.getElementById('dDesc').textContent=t.description||'';
+  document.getElementById('dFbName').textContent=t.name;
+  document.getElementById('dFbSub').textContent=t.layoutType;
+  const img=document.getElementById('dImg');
+  img.src=t.previewImage; img.alt=t.name+' 預覽圖';
+  img.onerror=()=>{ img.style.display='none'; document.getElementById('dFallback').style.display='grid'; };
+  // 若預覽圖不存在（尚未截圖），直接顯示 fallback 的 Unsplash 情境圖
+  fetch(t.previewImage,{method:'HEAD'}).catch(()=>{});
+  document.getElementById('dDemo').href=t.demoUrl;
+  document.getElementById('dPrompt').href=t.promptUrl;
+  const pages=['index.html','about.html','services.html','service-detail.html','portfolio.html','reviews.html','faq.html','booking.html','process.html','blog.html','blog-detail.html','contact.html'];
+  const base=t.demoUrl.replace(/index\.html$/,'');
+  document.getElementById('dPages').innerHTML=pages.map(p=>`<a href="${base+p}">${p}</a>`).join('');
+  document.getElementById('dKv').innerHTML=`
+    <dt>樣板編號</dt><dd>${t.id}</dd>
+    <dt>產業分類</dt><dd>${t.industryCategory} / ${t.industry||''}</dd>
+    <dt>色系</dt><dd>${t.colorTheme}</dd>
+    <dt>版型類型</dt><dd>${t.layoutType}</dd>
+    <dt>Hero 模式</dt><dd>${t.heroPattern||''}</dd>
+    <dt>頁面數</dt><dd>${t.pageCount} 頁完整網站</dd>`;
+  document.getElementById('dTags').innerHTML=getTemplateTags(t).map(x=>`<span style="font-size:12px;padding:6px 10px;border-radius:999px;background:#FAF6EF;border:1px solid #e7ddd0">${x}</span>`).join('');
+  const ham=document.getElementById('ham'),drawer=document.getElementById('drawer');
+  if(ham) ham.onclick=()=>drawer.classList.add('open');
+  drawer.querySelector('.drawer-bg').onclick=()=>drawer.classList.remove('open');
+  drawer.querySelector('.drawer-close').onclick=()=>drawer.classList.remove('open');
+})();
+</script>
+</body>
+</html>

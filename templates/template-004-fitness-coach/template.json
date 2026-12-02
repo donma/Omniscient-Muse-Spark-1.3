@@ -1,0 +1,32 @@
+{
+  "id": "template-004",
+  "slug": "fitness-coach",
+  "name": "鑄力教練 Iron Coach",
+  "industry": "健身教練",
+  "industryCategory": "美容健康",
+  "colorTheme": "深色高對比力量感",
+  "backgroundMode": "dark",
+  "layoutType": "Split Trust 專業信任型",
+  "previewImage": "assets/img/preview.jpg",
+  "zipFile": "../../downloads/template-004-fitness-coach.zip",
+  "hasZip": false,
+  "promptFile": "prompt.md",
+  "pageCount": 12,
+  "imageRich": true,
+  "status": "candidate",
+  "generatedBy": "Muse Spark 1.3 Contributor",
+  "pages": [
+    "index.html",
+    "about.html",
+    "services.html",
+    "service-detail.html",
+    "portfolio.html",
+    "reviews.html",
+    "faq.html",
+    "booking.html",
+    "process.html",
+    "blog.html",
+    "blog-detail.html",
+    "contact.html"
+  ]
+}

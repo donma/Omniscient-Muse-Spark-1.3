@@ -1,0 +1,32 @@
+{
+  "id": "template-005",
+  "slug": "film-studio",
+  "name": "暗房影像 Darkroom Films",
+  "industry": "影像工作室",
+  "industryCategory": "創意設計",
+  "colorTheme": "黑色電影感",
+  "backgroundMode": "dark",
+  "layoutType": "Masonry / Portfolio 作品牆",
+  "previewImage": "assets/img/preview.jpg",
+  "zipFile": "../../downloads/template-005-film-studio.zip",
+  "hasZip": false,
+  "promptFile": "prompt.md",
+  "pageCount": 12,
+  "imageRich": true,
+  "status": "candidate",
+  "generatedBy": "Muse Spark 1.3 Contributor",
+  "pages": [
+    "index.html",
+    "about.html",
+    "services.html",
+    "service-detail.html",
+    "portfolio.html",
+    "reviews.html",
+    "faq.html",
+    "booking.html",
+    "process.html",
+    "blog.html",
+    "blog-detail.html",
+    "contact.html"
+  ]
+}

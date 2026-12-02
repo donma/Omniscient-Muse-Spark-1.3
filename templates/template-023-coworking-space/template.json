@@ -1,0 +1,11 @@
+{
+  "id": "template-023",
+  "slug": "coworking-space",
+  "name": "白屋聚落 White House",
+  "industryCategory": "空間生活",
+  "backgroundMode": "light",
+  "layoutType": "Bento Grid 現代資訊版",
+  "previewImage": "assets/img/preview.jpg",
+  "hasZip": false,
+  "pageCount": 12
+}

@@ -1,0 +1,1 @@
+@media(max-width:1024px){.ed,.split,.grid3,.prog{grid-template-columns:1fr 1fr!important}.masonry{columns:2}}@media(max-width:640px){.ed,.grid3,.prog{grid-template-columns:1fr!important}.masonry{columns:1}.top-in{grid-template-columns:1fr auto!important}}

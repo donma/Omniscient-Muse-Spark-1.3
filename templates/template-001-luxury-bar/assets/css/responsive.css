@@ -1,0 +1,36 @@
+/* T001 RWD — 桌機多欄 / 平板雙欄 / 手機單欄，漢堡在右側 */
+@media(max-width:1024px){
+  .nav-d{display:none}
+  .burger{display:block}
+  .hours-mini{display:none}
+  .hero-inner{grid-template-columns:1fr;padding:130px 28px 64px}
+  .hero-info{border-left:0;padding-left:0;border-top:1px solid var(--line2);padding-top:18px;flex-direction:row;flex-wrap:wrap;gap:18px}
+  .vertical{display:none}
+  .story{grid-template-columns:1fr 1fr}
+  .sticky-num{position:static}
+  .menu-wrap{grid-template-columns:1fr}
+  .foot{grid-template-columns:1fr 1fr}
+  .sec{padding:72px 22px}
+}
+@media(max-width:680px){
+  .head-inner{padding:0 16px;height:66px}
+  .hero-frame{inset:12px}
+  .hero h1{font-size:42px}
+  .sec{padding:60px 16px}
+  .sec-head{flex-direction:column;align-items:flex-start}
+  .sec-head p{max-width:none}
+  .story{grid-template-columns:1fr}
+  .story-imgs .small{left:12px}
+  .dish{grid-template-columns:64px 1fr}
+  .dish img{width:64px;height:64px}
+  .price{grid-column:2}
+  .ev{grid-template-columns:84px 1fr}
+  .ev .btn{grid-column:1/-1;justify-content:center}
+  .invite{grid-template-columns:1fr}
+  .invite img{min-height:240px}
+  .invite div:last-child{padding:30px 22px}
+  .form-mini{grid-template-columns:1fr}
+  .quote-box{padding:40px 22px}
+  .foot{grid-template-columns:1fr}
+  .film img{height:300px}
+}

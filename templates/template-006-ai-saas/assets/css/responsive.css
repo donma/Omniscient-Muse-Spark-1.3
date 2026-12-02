@@ -1,0 +1,2 @@
+@media(max-width:1024px){.pill nav{display:none}.burger{display:block}.hero{grid-template-columns:1fr;padding-top:110px}.metrics{grid-template-columns:repeat(2,1fr)}.bento{grid-template-columns:1fr 1fr}.plans{grid-template-columns:1fr}.foot{grid-template-columns:1fr 1fr}}
+@media(max-width:640px){.bento{grid-template-columns:1fr}.metrics{grid-template-columns:1fr 1fr}.hero h1{font-size:38px}.foot{grid-template-columns:1fr}}

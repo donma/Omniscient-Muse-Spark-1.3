@@ -1,0 +1,44 @@
+/* T006 FlowMind — Bento SaaS，深色科技漸層，與T001黑金完全不同語彙 */
+:root{--bg:#070b16;--bg2:#0b1226;--card:#101a33;--card2:#0d1530;--line:rgba(120,160,255,.16);--line2:rgba(120,160,255,.32);--ink:#eaf1ff;--mut:#9aa8c7;--dim:#6b7a9e;--blue:#4da3ff;--vio:#8b7cff;--teal:#38e1c6;--sans:"Noto Sans TC",system-ui,sans-serif;--disp:"Sora","Noto Sans TC",sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(1000px 500px at 80% -10%,rgba(77,163,255,.18),transparent),radial-gradient(800px 500px at 10% 10%,rgba(139,124,255,.14),transparent),var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.7}
+a{color:inherit}img{max-width:100%;display:block}
+.pill{position:fixed;top:14px;left:50%;transform:translateX(-50%);z-index:90;display:flex;align-items:center;gap:4px;background:rgba(13,21,48,.85);border:1px solid var(--line2);border-radius:999px;padding:8px 10px 8px 16px;backdrop-filter:blur(14px);max-width:94vw}
+.pill .logo{font-family:var(--disp);font-weight:800;margin-right:10px;white-space:nowrap}.pill .logo i{color:var(--teal);font-style:normal}
+.pill nav{display:flex;gap:2px}.pill nav a{color:#cdd8f3;text-decoration:none;font-size:14px;padding:9px 13px;border-radius:999px;white-space:nowrap}.pill nav a:hover,.pill nav a.on{background:#1a2650;color:#fff}
+.pill .cta{margin-left:8px;background:linear-gradient(135deg,#4da3ff,#8b7cff);color:#fff;border:0;border-radius:999px;padding:10px 18px;font-weight:800;cursor:pointer;text-decoration:none;font-size:14px;white-space:nowrap}
+.burger{display:none;width:44px;height:44px;border-radius:12px;border:1px solid var(--line2);background:#141d3d;color:#fff;font-size:19px;cursor:pointer}
+.drawer{position:fixed;inset:0;z-index:120;display:none}.drawer.open{display:block}.drawer-bg{position:absolute;inset:0;background:rgba(0,0,0,.6)}.drawer-panel{position:absolute;top:0;right:0;bottom:0;width:min(360px,88vw);background:#0b1226;border-left:1px solid var(--line2);padding:22px;overflow:auto}.drawer-panel a.item{display:flex;justify-content:space-between;padding:14px 10px;text-decoration:none;border-bottom:1px solid var(--line);color:var(--ink)}
+.hero{max-width:1240px;margin:0 auto;padding:120px 24px 30px;display:grid;grid-template-columns:1.05fr .95fr;gap:26px;align-items:center}
+.eyebrow{font-size:12px;letter-spacing:.24em;color:var(--teal);font-weight:800}
+.hero h1{font-family:var(--disp);font-size:clamp(36px,4.6vw,60px);line-height:1.12;margin:14px 0}
+.hero h1 span{background:linear-gradient(90deg,#4da3ff,#8b7cff,#38e1c6);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:var(--mut);max-width:520px}
+.btns{display:flex;gap:10px;margin-top:20px;flex-wrap:wrap}.btn{border-radius:14px;padding:13px 22px;font-weight:800;text-decoration:none;display:inline-flex;gap:8px;align-items:center;border:0;cursor:pointer;font-size:14px}.btn-p{background:linear-gradient(135deg,#4da3ff,#8b7cff);color:#fff}.btn-g{background:#141d3d;color:#fff;border:1px solid var(--line2)}
+.logos{display:flex;gap:14px;margin-top:18px;color:var(--dim);font-size:12px;letter-spacing:.12em;flex-wrap:wrap}
+.ui{background:linear-gradient(180deg,#131f45,#0b1226);border:1px solid var(--line2);border-radius:22px;padding:18px;box-shadow:0 30px 80px rgba(40,80,255,.25);position:relative;overflow:hidden}
+.ui img{border-radius:14px;width:100%;height:300px;object-fit:cover}
+.float{position:absolute;background:#0e1734;border:1px solid var(--line2);border-radius:14px;padding:10px 14px;font-size:13px}.f1{top:26px;right:26px}.f2{bottom:26px;left:26px}
+.metrics{max-width:1240px;margin:0 auto;padding:10px 24px;display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.metrics div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}.metrics b{font-family:var(--disp);font-size:26px;color:#fff}.metrics span{color:var(--mut);font-size:13px}
+.sec{max-width:1240px;margin:0 auto;padding:60px 24px}
+.bento{display:grid;grid-template-columns:1.2fr .8fr .8fr;grid-template-rows:auto auto;gap:12px}
+.bento article{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px;min-height:200px}.bento article.big{grid-row:span 2;background:linear-gradient(180deg,#15224e,#0d1530)}.bento h3{margin:0 0 8px;font-size:19px}.bento p{color:var(--mut);font-size:14px;margin:0}
+.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}.plans div{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px}.plans .hot{border-color:var(--blue);box-shadow:0 0 0 1px var(--blue)}
+footer{border-top:1px solid var(--line);margin-top:30px}.foot{max-width:1240px;margin:0 auto;padding:36px 24px;display:grid;grid-template-columns:1.2fr 1fr 1fr 1fr;gap:18px}.foot a{color:var(--mut);text-decoration:none;font-size:14px;line-height:2}
+#toTop{position:fixed;right:18px;bottom:18px;width:48px;height:48px;border-radius:50%;background:#141d3d;color:#fff;border:1px solid var(--line2);display:none}
+.reveal{opacity:0;transform:translateY(20px);transition:.6s}.reveal.in{opacity:1;transform:none}
+
+
+/* __FALLBACK_LAYOUT__ 自動補丁：確保共用版式在任何樣板都有基本樣式 */
+.hero,.stage,.cover,.full,.spread,.split,.trust{max-width:1240px;margin:0 auto;padding:36px 24px}
+.hero img,.stage img,.cover img,.full img{width:100%;border-radius:14px;object-fit:cover}
+.ed,.grid3,.split,.trust,.bento,.matrix,.shop,.doc,.plans,.hub,.cards,.prog,.lineup{display:grid;gap:14px;margin-top:16px}
+.ed,.split,.trust{grid-template-columns:1fr 1fr}
+.grid3,.shop,.doc,.plans,.hub,.cards,.prog,.lineup{grid-template-columns:repeat(3,1fr)}
+.sec{max-width:1240px;margin:0 auto;padding:36px 24px}
+.masonry,.cols{columns:2;column-gap:14px;max-width:1240px;margin:0 auto;padding:24px}
+.drawer{position:fixed;inset:0;z-index:120;display:none}.drawer.open{display:block}.drawer-bg{position:absolute;inset:0;background:rgba(0,0,0,.55)}.drawer-panel{position:absolute;top:0;right:0;bottom:0;width:min(340px,86vw);padding:22px;overflow:auto}
+@media(max-width:900px){.ed,.split,.trust,.grid3,.shop,.doc,.plans,.hub,.cards,.prog,.lineup{grid-template-columns:1fr!important}.masonry,.cols{columns:1}}
+
+@media(max-width:800px){main div[style*="grid-template-columns:1fr 1fr"]{grid-template-columns:1fr !important}}

@@ -1,0 +1,2 @@
+@media(max-width:1024px){.nav{display:none}.burger{display:block}.cover{grid-template-columns:1fr}.cover img{height:380px}.spread{grid-template-columns:1fr}.shop{grid-template-columns:1fr 1fr}.foot{grid-template-columns:1fr 1fr}}
+@media(max-width:640px){.shop{grid-template-columns:1fr}.cover h1{font-size:40px}.foot{grid-template-columns:1fr}}

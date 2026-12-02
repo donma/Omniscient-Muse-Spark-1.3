@@ -1,0 +1,11 @@
+{
+  "id": "template-017",
+  "slug": "organic-grocery",
+  "name": "青綠選物 Green Mart",
+  "industryCategory": "零售商品",
+  "backgroundMode": "light",
+  "layoutType": "Product Catalog 商品目錄型",
+  "previewImage": "assets/img/preview.jpg",
+  "hasZip": false,
+  "pageCount": 12
+}

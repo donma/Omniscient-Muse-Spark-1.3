@@ -1,0 +1,11 @@
+{
+  "id": "template-012",
+  "slug": "art-gallery",
+  "name": "側廳藝廊 Side Gallery",
+  "industryCategory": "活動組織",
+  "backgroundMode": "dark",
+  "layoutType": "Left Rail 左側導覽型",
+  "previewImage": "assets/img/preview.jpg",
+  "hasZip": false,
+  "pageCount": 12
+}

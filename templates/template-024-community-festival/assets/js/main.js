@@ -1,0 +1,1 @@
+addEventListener('scroll',()=>{const e=document.getElementById('toTop');if(e)e.style.display=scrollY>600?'block':'none'});document.querySelectorAll('form[data-fake]').forEach(f=>f.addEventListener('submit',e=>{e.preventDefault();f.appendChild(Object.assign(document.createElement('p'),{textContent:'已收到（示範）。'}))}));

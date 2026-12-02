@@ -1,0 +1,11 @@
+{
+  "id": "template-021",
+  "slug": "local-farm",
+  "name": "大地餐桌 Earth Farm",
+  "industryCategory": "地方品牌",
+  "backgroundMode": "light",
+  "layoutType": "Storytelling 長卷軸",
+  "previewImage": "assets/img/preview.jpg",
+  "hasZip": false,
+  "pageCount": 12
+}

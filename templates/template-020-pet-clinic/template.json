@@ -1,0 +1,11 @@
+{
+  "id": "template-020",
+  "slug": "pet-clinic",
+  "name": "毛心診所 Paw Care",
+  "industryCategory": "寵物服務",
+  "backgroundMode": "light",
+  "layoutType": "Split Trust 專業信任型",
+  "previewImage": "assets/img/preview.jpg",
+  "hasZip": false,
+  "pageCount": 12
+}

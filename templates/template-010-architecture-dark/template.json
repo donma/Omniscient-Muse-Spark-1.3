@@ -1,0 +1,11 @@
+{
+  "id": "template-010",
+  "slug": "architecture-dark",
+  "name": "墨構建築 Architecture",
+  "industryCategory": "空間生活",
+  "backgroundMode": "dark",
+  "layoutType": "Case Study Index 案例索引型",
+  "previewImage": "assets/img/preview.jpg",
+  "hasZip": false,
+  "pageCount": 12
+}

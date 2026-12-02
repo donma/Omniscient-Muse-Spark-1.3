@@ -1,0 +1,10 @@
+/* T021 大地餐桌 — 手機：收起文字導覽，漢堡進場 */
+.m-burger{display:none!important}
+@media(max-width:860px){
+  header nav{display:none!important}
+  .m-burger{display:block!important}
+  .scroll section{margin-bottom:40px}
+}
+@media(max-width:900px){
+  .hub,.bento,.cards{grid-template-columns:1fr!important}
+}

@@ -1,0 +1,11 @@
+{
+  "id": "template-024",
+  "slug": "community-festival",
+  "name": "鬧熱祭 Matsuri",
+  "industryCategory": "活動組織",
+  "backgroundMode": "light",
+  "layoutType": "Event / Campaign 活動型",
+  "previewImage": "assets/img/preview.jpg",
+  "hasZip": false,
+  "pageCount": 12
+}

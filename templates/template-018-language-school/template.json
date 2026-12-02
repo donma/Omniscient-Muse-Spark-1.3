@@ -1,0 +1,11 @@
+{
+  "id": "template-018",
+  "slug": "language-school",
+  "name": "晴語學堂 Sunny Talk",
+  "industryCategory": "教育課程",
+  "backgroundMode": "light",
+  "layoutType": "Pricing-first 方案導向型",
+  "previewImage": "assets/img/preview.jpg",
+  "hasZip": false,
+  "pageCount": 12
+}

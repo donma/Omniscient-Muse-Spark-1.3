@@ -1,0 +1,14 @@
+{
+  "id": "template-003",
+  "name": "黑白衣櫥 Fashion Boutique",
+  "industryCategory": "零售商品",
+  "backgroundMode": "dark",
+  "pages": 12,
+  "hasZip": false,
+  "tags": [
+    "零售商品",
+    "服飾選物",
+    "深色底",
+    "Lookbook Gallery 型"
+  ]
+}

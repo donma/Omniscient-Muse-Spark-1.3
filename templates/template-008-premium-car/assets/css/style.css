@@ -1,0 +1,15 @@
+:root{--bg:#0a0b0d;--sil:#c9ced6;--ink:#eef1f5;--mut:#9aa1ad;--acc:#e11d2e}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans TC",sans-serif}img{max-width:100%;display:block}a{color:inherit}.top{position:sticky;top:0;z-index:90;background:#0a0b0d;border-bottom:1px solid #26282e}.top-in{max-width:1240px;margin:0 auto;height:66px;display:flex;gap:12px;align-items:center;padding:0 24px}.tabs{display:flex;gap:8px;margin:16px 0}.tabs span{border:1px solid #333;padding:8px 16px;font-size:13px}.tabs .on{background:#fff;color:#111}.spec{display:grid;grid-template-columns:1fr 1fr;gap:18px;max-width:1240px;margin:0 auto;padding:36px 24px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;max-width:1240px;margin:0 auto;padding:0 24px 36px}.cards div{border:1px solid #26282e;background:#121317}.cards img{height:200px;object-fit:cover;width:100%}.sec{max-width:1240px;margin:0 auto;padding:30px 24px}footer{border-top:1px solid #26282e}.foot{max-width:1240px;margin:0 auto;padding:24px;color:var(--mut);display:flex;justify-content:space-between}#toTop{position:fixed;right:18px;bottom:18px;width:48px;height:48px;background:#fff;color:#111;display:none}
+
+/* __FALLBACK_LAYOUT__ 自動補丁：確保共用版式在任何樣板都有基本樣式 */
+.hero,.stage,.cover,.full,.spread,.split,.trust{max-width:1240px;margin:0 auto;padding:36px 24px}
+.hero img,.stage img,.cover img,.full img{width:100%;border-radius:14px;object-fit:cover}
+.ed,.grid3,.split,.trust,.bento,.matrix,.shop,.doc,.plans,.hub,.cards,.prog,.lineup{display:grid;gap:14px;margin-top:16px}
+.ed,.split,.trust{grid-template-columns:1fr 1fr}
+.grid3,.shop,.doc,.plans,.hub,.cards,.prog,.lineup{grid-template-columns:repeat(3,1fr)}
+.sec{max-width:1240px;margin:0 auto;padding:36px 24px}
+.masonry,.cols{columns:2;column-gap:14px;max-width:1240px;margin:0 auto;padding:24px}
+.drawer{position:fixed;inset:0;z-index:120;display:none}.drawer.open{display:block}.drawer-bg{position:absolute;inset:0;background:rgba(0,0,0,.55)}.drawer-panel{position:absolute;top:0;right:0;bottom:0;width:min(340px,86vw);padding:22px;overflow:auto}
+@media(max-width:900px){.ed,.split,.trust,.grid3,.shop,.doc,.plans,.hub,.cards,.prog,.lineup{grid-template-columns:1fr!important}.masonry,.cols{columns:1}}
+
+@media(max-width:800px){main div[style*="grid-template-columns:1fr 1fr"]{grid-template-columns:1fr !important}}
+@media(max-width:900px){.car-top .car-bar nav.tabs{display:none!important}.car-bar .car-logo{font-size:15px}.shutter nav{grid-template-columns:1fr 1fr!important;gap:8px}.hero-garage{grid-template-columns:1fr!important}.car3{grid-template-columns:1fr!important}table{display:block;overflow-x:auto;white-space:nowrap}img{max-width:100%}}

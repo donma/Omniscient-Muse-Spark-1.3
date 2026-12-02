@@ -1,0 +1,32 @@
+# ===== 全職設計視角：不進版控的檔案 =====
+
+# AI 施工規格書（內部文件，不公開）
+全職設計視角_24_套輕量化ai施工文件.md
+
+# 工具 / 掃描 / 暫存腳本（一律不進版控）
+*.py
+_auditfull.py
+_scan4.js
+_th*.js
+_v*.js
+_v*.py
+_m*.py
+_gen*.js
+_fix*.js
+_patch*.js
+_ck*.js
+_dbg*.js
+_scan*.js
+_audit*.js
+_audit*.jsonl
+_t*.js
+PLACEHOLDER*
+_tmp*
+
+# 未來產出的下載包（體積大，不進版控，需要時再打包）
+downloads/*.zip
+
+# 系統檔
+.DS_Store
+Thumbs.db
+desktop.ini

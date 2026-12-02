@@ -1,0 +1,1 @@
+| Hero | https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=1200&auto=format&fit=crop |

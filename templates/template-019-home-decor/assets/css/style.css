@@ -1,0 +1,33 @@
+/* T019 暖白雜誌 — 與T015區隔：居家閱讀流，不對稱跨頁 */
+:root{--bg:#faf6f0;--card:#fff;--line:#e6d9c6;--ink:#2e2a24;--mut:#7a6c5e;--clay:#9c6b4f;--sans:"Noto Sans TC",system-ui,sans-serif;--serif:"Noto Serif TC",serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.85}img{max-width:100%;display:block}a{color:inherit}
+.top{position:sticky;top:0;z-index:90;background:rgba(250,246,240,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top-in{max-width:1240px;margin:0 auto;height:68px;display:flex;align-items:center;gap:16px;padding:0 24px}
+.brand{font-family:var(--serif);font-weight:900;text-decoration:none;font-size:19px}.brand small{font-size:10px;letter-spacing:.3em;color:var(--clay);display:block}
+.nav{display:flex;gap:2px;margin:0 auto}.nav a{text-decoration:none;font-size:14px;padding:9px 13px;border-radius:999px;color:#5d5347}.nav a.on,.nav a:hover{background:#2e2a24;color:#fff}
+.btn{border-radius:999px;padding:12px 22px;font-weight:800;text-decoration:none;font-size:14px;border:0;cursor:pointer}.btn-d{background:#2e2a24;color:#fff}.btn-l{background:#fff;border:1px solid var(--line)}
+.burger{display:none;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:#fff}
+.drawer{position:fixed;inset:0;z-index:120;display:none}.drawer.open{display:block}.drawer-bg{position:absolute;inset:0;background:rgba(0,0,0,.35)}.drawer-panel{position:absolute;top:0;right:0;bottom:0;width:min(340px,86vw);background:#faf6f0;padding:22px}
+.drawer-panel a.item{display:block;padding:14px 10px;text-decoration:none;border-bottom:1px solid var(--line)}
+.cover{max-width:1240px;margin:0 auto;padding:44px 24px;display:grid;grid-template-columns:.9fr 1.1fr;gap:26px;align-items:end}
+.issue{font-size:12px;letter-spacing:.3em;color:var(--clay);font-weight:800}.cover h1{font-family:var(--serif);font-size:clamp(38px,5vw,64px);line-height:1.1;margin:12px 0}.cover figure{margin:0;position:relative}.cover img{border-radius:18px;height:520px;object-fit:cover;width:100%}.sticker{position:absolute;left:16px;bottom:16px;background:#2e2a24;color:#fff;border-radius:14px;padding:12px 16px;font-size:13px}
+.toc{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}.toc a{font-size:13px;border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 14px;text-decoration:none}
+.sec{max-width:1240px;margin:0 auto;padding:46px 24px}
+.spread{display:grid;grid-template-columns:1.1fr .9fr;gap:22px;background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden}.spread img{height:340px;object-fit:cover;width:100%}.spread div{padding:28px}
+.shop{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:16px}.shop div{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}.shop img{height:220px;object-fit:cover;width:100%}.shop p{padding:0 16px 16px;color:var(--mut);font-size:14px}.shop b{display:block;padding:14px 16px 0}
+footer{background:#2e2a24;color:#e9dcc8;margin-top:30px}.foot{max-width:1240px;margin:0 auto;padding:34px 24px;display:grid;grid-template-columns:1.2fr 1fr 1fr 1fr;gap:14px}.foot a{color:#e9dcc8;text-decoration:none;font-size:14px;line-height:2}
+#toTop{position:fixed;right:18px;bottom:18px;width:48px;height:48px;border-radius:50%;background:#2e2a24;color:#fff;border:0;display:none}
+
+
+/* __FALLBACK_LAYOUT__ 自動補丁：確保共用版式在任何樣板都有基本樣式 */
+.hero,.stage,.cover,.full,.spread,.split,.trust{max-width:1240px;margin:0 auto;padding:36px 24px}
+.hero img,.stage img,.cover img,.full img{width:100%;border-radius:14px;object-fit:cover}
+.ed,.grid3,.split,.trust,.bento,.matrix,.shop,.doc,.plans,.hub,.cards,.prog,.lineup{display:grid;gap:14px;margin-top:16px}
+.ed,.split,.trust{grid-template-columns:1fr 1fr}
+.grid3,.shop,.doc,.plans,.hub,.cards,.prog,.lineup{grid-template-columns:repeat(3,1fr)}
+.sec{max-width:1240px;margin:0 auto;padding:36px 24px}
+.masonry,.cols{columns:2;column-gap:14px;max-width:1240px;margin:0 auto;padding:24px}
+.drawer{position:fixed;inset:0;z-index:120;display:none}.drawer.open{display:block}.drawer-bg{position:absolute;inset:0;background:rgba(0,0,0,.55)}.drawer-panel{position:absolute;top:0;right:0;bottom:0;width:min(340px,86vw);padding:22px;overflow:auto}
+@media(max-width:900px){.ed,.split,.trust,.grid3,.shop,.doc,.plans,.hub,.cards,.prog,.lineup{grid-template-columns:1fr!important}.masonry,.cols{columns:1}}
+
+@media(max-width:800px){main div[style*="grid-template-columns:1fr 1fr"]{grid-template-columns:1fr !important}}

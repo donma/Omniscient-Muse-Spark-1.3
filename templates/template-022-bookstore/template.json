@@ -1,0 +1,11 @@
+{
+  "id": "template-022",
+  "slug": "bookstore",
+  "name": "紙香書店 Paper Books",
+  "industryCategory": "地方品牌",
+  "backgroundMode": "light",
+  "layoutType": "Knowledge Hub 知識中心型",
+  "previewImage": "assets/img/preview.jpg",
+  "hasZip": false,
+  "pageCount": 12
+}

@@ -1,0 +1,32 @@
+{
+  "id": "template-003",
+  "slug": "fashion-boutique",
+  "name": "黑白衣櫥 Fashion Boutique",
+  "industry": "服飾選物",
+  "industryCategory": "零售商品",
+  "colorTheme": "黑白灰精品",
+  "backgroundMode": "dark",
+  "layoutType": "Lookbook Gallery 型",
+  "previewImage": "assets/img/preview.jpg",
+  "zipFile": "../../downloads/template-003-fashion-boutique.zip",
+  "hasZip": false,
+  "promptFile": "prompt.md",
+  "pageCount": 12,
+  "imageRich": true,
+  "status": "candidate",
+  "generatedBy": "Muse Spark 1.3 Contributor",
+  "pages": [
+    "index.html",
+    "about.html",
+    "services.html",
+    "service-detail.html",
+    "portfolio.html",
+    "reviews.html",
+    "faq.html",
+    "booking.html",
+    "process.html",
+    "blog.html",
+    "blog-detail.html",
+    "contact.html"
+  ]
+}

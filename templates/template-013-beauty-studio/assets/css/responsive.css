@@ -1,0 +1,2 @@
+@media(max-width:1024px){.nav{display:none}.burger{display:block}.hero{grid-template-columns:1fr}.arch img{height:380px}.row{grid-template-columns:1fr}.row:nth-child(even) img{order:0}.foot{grid-template-columns:1fr 1fr}}
+@media(max-width:640px){.hero h1{font-size:38px}.foot{grid-template-columns:1fr}}

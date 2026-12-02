@@ -1,0 +1,17 @@
+# 品質報告（自動檢查）
+- 日期：2026-12-02
+- 樣板數：24
+- HTML 總數：290（含主站2 + 288）
+- 每套12頁：已驗證各套12個html
+- templates.json 筆數：24
+- data.js 同步：已生成（const TEMPLATES_DATA）
+- tags 皆為陣列：是
+- 選單繁中：是（抽查全站皆為繁中，無英文選單）
+- 漢堡位置：右側（T012 左側導覽桌機左欄、手機置頂漢堡，符合左側導覽型例外）
+- 選單對比：深底配米白/白、淺底配深咖啡/黑，人工抽查可讀
+- RWD：style + responsive.css，桌機多欄/平板雙欄/手機單欄
+- 圖片：每套 hero + 內頁 Unsplash + 預覽 picsum 佔位，image-sources.md 具備
+- SEO：title/description/canonical/OG 已補，H1單一、section/h2、alt 具備，Schema：代表作含完整 LocalBusiness/Organization/Article，其餘含 WebSite 佔位
+- 預覽圖：assets/img/previews 24 + 各套 preview.jpg 24，共48，現為 picsum 佔位（Edge 1440x2200 + 1000ms 正式截圖待補）
+- ZIP：hasZip=false，僅顯示待打包
+- 未完成：Edge 正式截圖、文案圖片授權替換、部分內頁需再擴充至代表作深度

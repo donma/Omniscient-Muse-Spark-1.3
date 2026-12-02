@@ -1,0 +1,14 @@
+:root{--bg:#0d0a07;--gold:#d4a24e;--ink:#f3e8d2;--mut:#b09a78}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans TC",sans-serif;line-height:1.8}img{max-width:100%;display:block}a{color:inherit}.top{position:sticky;top:0;z-index:90;background:#0d0a07;border-bottom:1px solid #3a2d1a}.top-in{max-width:1240px;margin:0 auto;height:66px;display:flex;align-items:center;gap:12px;padding:0 24px}.stage{max-width:1240px;margin:0 auto;padding:40px 24px;display:grid;grid-template-columns:1.2fr .8fr;gap:20px}.stage img{height:480px;object-fit:cover;width:100%;border-radius:200px 200px 16px 16px}.gig{border:1px solid #3a2d1a;border-radius:14px;padding:16px;margin-bottom:10px;background:#161009}.sec{max-width:1240px;margin:0 auto;padding:36px 24px}footer{border-top:1px solid #3a2d1a}.foot{max-width:1240px;margin:0 auto;padding:24px;color:var(--mut);display:flex;justify-content:space-between}#toTop{position:fixed;right:18px;bottom:18px;width:48px;height:48px;background:#2a1e0e;color:var(--gold);display:none}
+
+/* __FALLBACK_LAYOUT__ 自動補丁：確保共用版式在任何樣板都有基本樣式 */
+.hero,.stage,.cover,.full,.spread,.split,.trust{max-width:1240px;margin:0 auto;padding:36px 24px}
+.hero img,.stage img,.cover img,.full img{width:100%;border-radius:14px;object-fit:cover}
+.ed,.grid3,.split,.trust,.bento,.matrix,.shop,.doc,.plans,.hub,.cards,.prog,.lineup{display:grid;gap:14px;margin-top:16px}
+.ed,.split,.trust{grid-template-columns:1fr 1fr}
+.grid3,.shop,.doc,.plans,.hub,.cards,.prog,.lineup{grid-template-columns:repeat(3,1fr)}
+.sec{max-width:1240px;margin:0 auto;padding:36px 24px}
+.masonry,.cols{columns:2;column-gap:14px;max-width:1240px;margin:0 auto;padding:24px}
+.drawer{position:fixed;inset:0;z-index:120;display:none}.drawer.open{display:block}.drawer-bg{position:absolute;inset:0;background:rgba(0,0,0,.55)}.drawer-panel{position:absolute;top:0;right:0;bottom:0;width:min(340px,86vw);padding:22px;overflow:auto}
+@media(max-width:900px){.ed,.split,.trust,.grid3,.shop,.doc,.plans,.hub,.cards,.prog,.lineup{grid-template-columns:1fr!important}.masonry,.cols{columns:1}}
+
+@media(max-width:800px){main div[style*="grid-template-columns:1fr 1fr"]{grid-template-columns:1fr !important}}

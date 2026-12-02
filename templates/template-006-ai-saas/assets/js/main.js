@@ -1,0 +1,5 @@
+(function(){const d=document.getElementById('drawer'),b=document.getElementById('burger');if(b&&d){b.onclick=()=>d.classList.add('open');d.querySelector('.drawer-bg').onclick=()=>d.classList.remove('open');const c=d.querySelector('.drawer-close');if(c)c.onclick=()=>d.classList.remove('open');}
+const t=document.getElementById('toTop');addEventListener('scroll',()=>{t.style.display=scrollY>600?'block':'none'},{passive:true});if(t)t.onclick=()=>scrollTo({top:0,behavior:'smooth'});
+document.querySelectorAll('form[data-fake]').forEach(f=>f.addEventListener('submit',e=>{e.preventDefault();const p=document.createElement('p');p.style.color='#38e1c6';p.textContent='已收到預約，我們將以 Email 聯繫（示範，不會真的送出）。';f.appendChild(p);}));
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+const l=document.getElementById('loader');if(l){addEventListener('load',()=>setTimeout(()=>l.style.display='none',400));setTimeout(()=>l.style.display='none',2000);}})();

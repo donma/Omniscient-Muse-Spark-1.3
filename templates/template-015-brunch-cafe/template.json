@@ -1,0 +1,11 @@
+{
+  "id": "template-015",
+  "slug": "brunch-cafe",
+  "name": "奶油早午餐 Butter Brunch",
+  "industryCategory": "餐飲甜點",
+  "backgroundMode": "light",
+  "layoutType": "Magazine 雜誌式首頁",
+  "previewImage": "assets/img/preview.jpg",
+  "hasZip": false,
+  "pageCount": 12
+}
