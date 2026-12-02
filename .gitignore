@@ -26,6 +26,12 @@ _tmp*
 # 未來產出的下載包（體積大，不進版控，需要時再打包）
 downloads/*.zip
 
+# 審查用暫存圖（工作檔不進版控）
+assets/img/review/
+assets/img/review-mob/
+assets/img/previews/*-check.jpg
+assets/img/previews/*-mob-check.jpg
+
 # 系統檔
 .DS_Store
 Thumbs.db

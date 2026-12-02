@@ -1,1 +1,2 @@
 @media(max-width:900px){.stage,.spec{grid-template-columns:1fr!important}.cards{grid-template-columns:1fr!important}}
+@media(max-width:640px){.mist-bar{height:60px;gap:8px}.mist-bar nav{display:none!important}.mist-bar a[href="booking.html"]{white-space:nowrap;padding:9px 16px;font-size:14px}}
