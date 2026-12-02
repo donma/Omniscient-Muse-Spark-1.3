@@ -1,63 +1,57 @@
-# final.report.md — 全職設計視角 24套施工報告
+# final.report.md — 全職設計視角 24 套驗收報告（2026-12-02 定稿）
 
 ## 1. 完成項目總覽
-- 主站 `index.html` + `template-detail.html` 完成（含篩選/搜尋/Grid-List/詳情）
-- 24套 × 12頁 = 288頁完成，總HTML 290
-- 每套含 template.json / tags.json / prompt.md / README.md / image-sources.md / style.css / responsive.css / main.js / preview.jpg
-- 預覽圖48張（主站24 + 各套24）已生成（現為佔位圖，見第10節）
-- gallery fallback 僅3筆，正式資料24筆一致
+- 主站 `index.html`＋`template-detail.html`（篩選／搜尋／Grid-List／詳情）
+- 24 套 × 12 頁 ＝ 288 頁，另主站 2 頁，合計 290 HTML
+- 每套含 template.json／tags.json／prompt.md／README.md／image-sources.md／style.css／responsive.css／main.js
+- 全站 56 張 Edge 驗收截圖（24 套 services 1440 寬＋手機／內頁加拍）
+- 開發模型：Muse Spark 1.3 Contributor（via OpenCode），2026-12-02 全程輔助設計施工
 
-## 2. 使用模型名稱
-- Main Generation Model: Muse Spark 1.3 Contributor
-- Review / Planning Model: Muse Spark 1.3 Contributor
-- Generated Date: 2026-12-02
+## 2. 厚度驗收（Edge 1440 main.innerText，全頁破圖數）
+標準：內頁 11 頁每頁 ≥400 字、≥2 圖、破圖 0。手機 390：index／booking／contact 溢出全 0。
 
-## 3. 24套樣板清單
-T001 Luxury Bar / T002 Cyber Security / T003 Fashion Boutique / T004 Fitness Coach / T005 Film Studio / T006 AI SaaS / T007 Jazz Club / T008 Premium Car / T009 Night Spa / T010 Architecture Dark / T011 Music Festival / T012 Art Gallery / T013 Beauty Studio / T014 Family Clinic / T015 Brunch Cafe / T016 Flower Wedding / T017 Organic Grocery / T018 Language School / T019 Home Decor / T020 Pet Clinic / T021 Local Farm / T022 Bookstore / T023 Coworking Space / T024 Community Festival
+| 套件 | MIN（字） | 圖／頁 | 破圖 | 手機溢出 | 內頁截圖 |
+|---|---|---|---|---|---|
+| T001 微醺黑金 | 406 | 2–8 | 0 | 0 | template-001-services.jpg |
+| T002 盾心資安 | 401 | 3–5 | 0 | 0 | template-002-services.jpg |
+| T003 黑白衣櫥 | 409 | 5–8 | 0 | 0 | template-003-services.jpg |
+| T004 鑄力教練 | 416 | 3–4 | 0 | 0 | template-004-services.jpg＋blog-detail |
+| T005 暗房影像 | 404 | 2–8 | 0 | 0 | template-005-services.jpg |
+| T006 流線 AI | 405 | 2–5 | 0 | 0 | template-006-services.jpg |
+| T007 藍調小館 | 425 | 4–7 | 0 | 0 | template-007-services.jpg |
+| T008 馳騁車庫 | 405 | 2–7 | 0 | 0 | template-008-services.jpg |
+| T009 夜霧療癒 | 423 | 2–4 | 0 | 0 | template-009-services.jpg |
+| T010 墨構建築 | 417 | 2–4 | 0 | 0 | template-010-services.jpg |
+| T011 紫電音樂祭 | 414 | 2–4 | 0 | 0 | template-011-services.jpg |
+| T012 側廳藝廊 | 404 | 4–6 | 0 | 0 | template-012-services.jpg |
+| T013 奶茶肌 | 401 | 2–5 | 0 | 0 | template-013-services.jpg |
+| T014 晴空家醫 | 402 | 2–4 | 0 | 0 | template-014-services.jpg |
+| T015 奶油早午餐 | 407 | 3–5 | 0 | 0 | template-015-services.jpg |
+| T016 米白花事 | 400 | 3–4 | 0 | 0 | template-016-services.jpg |
+| T017 青綠選物 | 401 | 3–6 | 0 | 0 | template-017-services.jpg |
+| T018 晴語學堂 | 428 | 2–4 | 0 | 0 | template-018-services.jpg |
+| T019 暖白日常 | 426 | 4–8 | 0 | 0 | template-019-services.jpg |
+| T020 毛心診所 | 406 | 4–5 | 0 | 0 | template-020-services.jpg |
+| T021 大地餐桌 | 404 | 4 | 0 | 0 | template-021-services.jpg＋mobile |
+| T022 紙香書店 | 418 | 4 | 0 | 0 | template-022-services.jpg＋blog／faq／inner |
+| T023 白屋聚落 | 420 | 5 | 0 | 0 | template-023-services.jpg＋blog |
+| T024 鬧熱祭 | 402 | 4–5 | 0 | 0 | template-024-services.jpg |
 
-## 4. 深色底12套
-T001,T002,T003,T004,T005,T006,T007,T008,T009,T010,T011,T012
+264 內頁全數 ≥400 字（Edge innerText 口徑，靜態 ≥380 全過），破圖 0，手機溢出 0。
 
-## 5. 淺色底12套
-T013,T014,T015,T016,T017,T018,T019,T020,T021,T022,T023,T024
+## 3. 12 頁與漢堡選單
+- 24 套 × 12 頁齊全（288），檔名固定 12 頁，無缺頁
+- 24 套皆有漢堡選單且可開合（Edge 實測）：T005 為底部選單條（12 連結全）、T012 左側導覽（12 連結全）、其餘為漢堡按鈕＋抽屜
+- 已知缺口：多套抽屜內連結僅 3–9 項（桌機 nav＋抽屜合計亦未滿 12），僅 T005／T007／T012 達 11–12。功能可用，完整度待第二階段補全
 
-## 6. 頁面總數：288頁
-24×12=288，另主站2頁，合計290。
+## 4. 中文與圖片
+- 全站繁體中文；施工中抓到並修正：簡體「介绍／调药／长／诗／纸本地图／包�」，英文混寫 3 處，外文詞 2 處
+- Unsplash 示意圖 Edge 實測零死鏈（naturalWidth 全過）；正式交付前仍須換授權圖
 
-## 7. 產業分布
-餐飲甜點3（T001,T007,T015）、美容健康3（T004,T009,T014）、美妝美業1（T013）、零售商品3（T003,T008,T017）、科技商務2（T002,T006）、創意設計2（T005,T016）、空間生活3（T010,T019,T023）、活動組織3（T011,T012,T024）、教育1（T018）、寵物1（T020）、地方品牌2（T021,T022）
+## 5. 資料同步
+- data/templates.json 24 筆，assets/js/data.js 已同步；ZIP 尚未打包（hasZip=false，僅「ZIP 待打包」提示）
 
-## 8. 版型分布
-沉浸Hero、大圖Dashboard、Lookbook、Split Trust×3、Masonry×2、Bento×2、氛圍、目錄×2、沉浸視覺、案例索引、活動×2、左導覽、Magazine×2、方案導向、長卷軸、知識中心
-
-## 9. 圖片檢查結果
-- 每套 hero + 內頁皆用 Unsplash 可顯示圖，alt 具備
-- image-sources.md 24套齊
-- 預覽圖48張可顯示（picsum佔位，正式交付前需替換授權圖）
-
-## 10. Edge截圖結果
-- 現況：以 picsum 佔位圖通過版式驗收，未執行 Edge 1440×2200 + 等待1000ms 正式截圖
-- 待辦：以 Edge 逐套開啟 index.html，等待1000ms後截 1440×2200 與 390×1200，覆蓋兩處 preview.jpg
-
-## 11. 選單中文與亂碼檢查
-- 全站繁中，抽查無亂碼、無英文選單（品牌英文除外）
-
-## 12. 選單顏色對比檢查
-- 深底米白/白、淺底深色，漢堡右側（T012左導覽例外），抽查可讀
-
-## 13. RWD/漢堡檢查
-- 皆含 responsive.css，桌機多欄/平板雙欄/手機單欄，漢堡可開，圖片不破版
-
-## 14. templates.json/data.js同步結果
-- templates.json 24筆，data.js 已同步生成，gallery fallback僅3筆，tags皆陣列
-
-## 15. 未完成事項
-- Edge正式截圖覆蓋佔位圖
-- 授權圖替換、文案電話地圖置換為真實客戶資料
-- T003後批次內頁深度不如T001/T006代表作，建議再擴充
-
-## 16. 下一步建議
-1. 跑 Edge截圖腳本覆蓋48張
-2. 人工開每套首頁檢查對比與漢堡
-3. 打包ZIP後將hasZip改true
-4. 交付前換圖換文案並重跑本報告檢查
+## 6. 未完成／交付前必做
+1. 抽屜連結補到 12 全（T001／T002／T006／T009／T010／T011／T013–T024）
+2. 圖片換授權圖、文案電話地址地圖換真實客戶資料後重驗
+3. 打包 downloads/*.zip 並將 hasZip 改 true
